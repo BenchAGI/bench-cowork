@@ -24,6 +24,15 @@ A review covers:
 6. **Comments** — are there comments explaining *what* (delete them)? Are there comments missing that explain *why* (add them)?
 7. **Simplification** — would the `simplify` skill find anything here?
 
+## BenchAGI Mono exception
+
+For BenchAGI/BenchAGI_Mono_Repo, read AGENTS.md and REVIEW.md from trusted main.
+Use the procedure in docs/skills/hammer-anvil/claude-pr-handoff.md. For interactive
+work run `node scripts/orchestra/review-session.mjs start <PR>` from that checkout
+and recheck with finishArgs. An assigned Orchestra job stays in its runner.
+Return evidence and the next action. Skip the generic approval and posting
+instructions below for Mono. Only Orchestra promotes the verified head.
+
 ## Workflow
 
 ### 1. Read the diff
